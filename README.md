@@ -52,7 +52,7 @@ This project implements the front-end of a compiler for a specific toy programmi
 -   **`estruturas/`**: Custom data structures, such as `hash_table.c` for symbols and `arvore.c` for AST nodes.
 -   **`arquivos_teste/`**: Sample source code files (`fonte1.txt`, `fonte2.txt`) used to validate the compiler.
 -   **`RelatorioTecnico2.pdf`**: Detailed technical documentation regarding the implementation and language specifications.
-- 
+  
 ## What I Learned
 
 -   **Language Specification**: Defining formal grammars using Backus-Naur Form (BNF).
