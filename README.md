@@ -26,25 +26,17 @@ This project implements the front-end of a compiler for a specific toy programmi
 
 ### Step-by-Step Execution
 
-1.  **Generate Parser and Lexer**:
+1.  **Build** (runs Bison, Flex and GCC):
     ```
-    bison -d src/analise_sintatica.y -o src/analise_sintatica.tab.c
-    flex -o src/lex.yy.c src/analise_lexica.l
-    
+    make
     ```
-    
-2.  **Compile the Project**:
 
+2.  **Run with a source file**, from the project root:
     ```
-    gcc src/analise_sintatica.tab.c src/lex.yy.c estruturas/hash_table.c estruturas/arvore.c -o compiler
-    
+    ./compiler arquivos_teste/fonte1.txt
     ```
-    
-3.  **Execute with a Source File**:
-
-    ```
-    ./compiler < arquivos_teste/fonte1.txt
-    ```
+    The symbol tables are printed to the terminal and the tree is saved in `arvores_geradas/`.
+    `fonte2.txt` contains an intentional lexical error, to show the error reporting.
 
 ## Project Structure
 
@@ -65,9 +57,3 @@ This project implements the front-end of a compiler for a specific toy programmi
 -   **Semantic Analysis**: Implement type checking and scope verification (e.g., ensuring variables are declared before use).
 -   **Intermediate Code Generation**: Translate the AST into Three-Address Code (3AC) or LLVM IR.
 -   **Optimization**: Add basic code optimization passes like constant folding or dead code elimination.
-
-
-
-
-
-

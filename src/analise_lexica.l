@@ -1,11 +1,11 @@
 %{
     #include <stdio.h>
     #include <string.h>
-    #include "..\estruturas\hash_table.h"
+    #include "../estruturas/hash_table.h"
     #include "analise_sintatica.tab.h"
 
-    TabelaSimbolo *T;
-    TabelaReservada *R;
+    extern TabelaSimbolo *T;
+    extern TabelaReservada *R;
 
     extern int linhasArq;
     extern int errolex;

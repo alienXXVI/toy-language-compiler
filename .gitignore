@@ -1,0 +1,7 @@
+compiler
+*.exe
+*.o
+src/lex.yy.c
+src/analise_sintatica.tab.*
+arvores_geradas/
+.vscode/

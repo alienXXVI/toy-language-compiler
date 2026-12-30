@@ -1,7 +1,7 @@
 %{
     #include <stdio.h>
-    #include "..\estruturas\arvore.h"
-    #include "..\estruturas\hash_table.h"
+    #include "../estruturas/arvore.h"
+    #include "../estruturas/hash_table.h"
     
     extern int yylex();
     extern int yyparse();
@@ -743,7 +743,7 @@ int main(int argc, char **argv) {
 
     if (!yynerrs && !errolex) {
         // salvarArvoreEmArquivo(arvore, filename);
-        salvarArvoreEmArquivo(arvore, "../arvores_geradas", filename);
+        salvarArvoreEmArquivo(arvore, "arvores_geradas", filename);
     } else {
         yyerror("Erro sintatico.");
     }
